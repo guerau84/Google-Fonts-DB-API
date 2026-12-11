@@ -13401,6 +13401,102 @@
       ]
     },
     {
+      "id": "google-sans-gurage",
+      "family": "Google Sans Gurage",
+      "category": "sans-serif",
+      "designer": "Google",
+      "variable": true,
+      "styles": [
+        "normal",
+        "italic"
+      ],
+      "weights": [
+        400
+      ],
+      "subsets": [
+        "ethiopic",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "opsz",
+        "wght"
+      ]
+    },
+    {
+      "id": "google-sans-khmer-loopless",
+      "family": "Google Sans Khmer Loopless",
+      "category": "sans-serif",
+      "designer": "Google",
+      "variable": true,
+      "styles": [
+        "normal",
+        "italic"
+      ],
+      "weights": [
+        400
+      ],
+      "subsets": [
+        "khmer",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "opsz",
+        "wght"
+      ]
+    },
+    {
+      "id": "google-sans-lao-loopless",
+      "family": "Google Sans Lao Loopless",
+      "category": "sans-serif",
+      "designer": "Google",
+      "variable": true,
+      "styles": [
+        "normal",
+        "italic"
+      ],
+      "weights": [
+        400
+      ],
+      "subsets": [
+        "lao",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "opsz",
+        "wght"
+      ]
+    },
+    {
+      "id": "google-sans-thai-loopless",
+      "family": "Google Sans Thai Loopless",
+      "category": "sans-serif",
+      "designer": "Google",
+      "variable": true,
+      "styles": [
+        "normal",
+        "italic"
+      ],
+      "weights": [
+        400
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "thai"
+      ],
+      "axes": [
+        "opsz",
+        "wght"
+      ]
+    },
+    {
       "id": "gorditas",
       "family": "Gorditas",
       "category": "display",
@@ -43289,5 +43385,5 @@
       "axes": []
     }
   ],
-  "total": 2043
+  "total": 2047
 }

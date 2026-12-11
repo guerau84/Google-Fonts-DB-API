@@ -3,7 +3,7 @@
     {
       "id": "menu",
       "name": "Menu",
-      "count": 2038,
+      "count": 2042,
       "families": [
         "42dot-sans",
         "abeezee",
@@ -631,6 +631,10 @@
         "google-sans",
         "google-sans-code",
         "google-sans-flex",
+        "google-sans-gurage",
+        "google-sans-khmer-loopless",
+        "google-sans-lao-loopless",
+        "google-sans-thai-loopless",
         "gorditas",
         "gothic-a1",
         "gotu",
@@ -2048,7 +2052,7 @@
     {
       "id": "latin",
       "name": "Latin",
-      "count": 1896,
+      "count": 1900,
       "families": [
         "42dot-sans",
         "abeezee",
@@ -2672,6 +2676,10 @@
         "google-sans",
         "google-sans-code",
         "google-sans-flex",
+        "google-sans-gurage",
+        "google-sans-khmer-loopless",
+        "google-sans-lao-loopless",
+        "google-sans-thai-loopless",
         "gorditas",
         "gothic-a1",
         "gotu",
@@ -3951,7 +3959,7 @@
     {
       "id": "latin-ext",
       "name": "Latin Ext",
-      "count": 1569,
+      "count": 1573,
       "families": [
         "abeezee",
         "abhaya-libre",
@@ -4457,6 +4465,10 @@
         "google-sans",
         "google-sans-code",
         "google-sans-flex",
+        "google-sans-gurage",
+        "google-sans-khmer-loopless",
+        "google-sans-lao-loopless",
+        "google-sans-thai-loopless",
         "gothic-a1",
         "gotu",
         "gowun-batang",
@@ -7381,7 +7393,7 @@
     {
       "id": "thai",
       "name": "Thai",
-      "count": 35,
+      "count": 36,
       "families": [
         "anuphan",
         "athiti",
@@ -7392,6 +7404,7 @@
         "chonburi",
         "fahkwang",
         "google-sans",
+        "google-sans-thai-loopless",
         "ibm-plex-sans-thai",
         "ibm-plex-sans-thai-looped",
         "itim",
@@ -7423,7 +7436,7 @@
     {
       "id": "khmer",
       "name": "Khmer",
-      "count": 29,
+      "count": 30,
       "families": [
         "angkor",
         "battambang",
@@ -7435,6 +7448,7 @@
         "fasthand",
         "freehand",
         "google-sans",
+        "google-sans-khmer-loopless",
         "hanuman",
         "kantumruy-pro",
         "kdam-thmor-pro",
@@ -7716,6 +7730,36 @@
       ]
     },
     {
+      "id": "ethiopic",
+      "name": "Ethiopic",
+      "count": 8,
+      "families": [
+        "abyssinica-sil",
+        "agbalumo",
+        "google-sans",
+        "google-sans-gurage",
+        "hibur-mono",
+        "menbere",
+        "noto-sans-ethiopic",
+        "noto-serif-ethiopic"
+      ]
+    },
+    {
+      "id": "lao",
+      "name": "Lao",
+      "count": 8,
+      "families": [
+        "dhyana",
+        "google-sans",
+        "google-sans-lao-loopless",
+        "noto-sans-lao",
+        "noto-sans-lao-looped",
+        "noto-sans-lao-ui",
+        "noto-serif-lao",
+        "phetsarath"
+      ]
+    },
+    {
       "id": "armenian",
       "name": "Armenian",
       "count": 7,
@@ -7727,34 +7771,6 @@
         "noto-sans-armenian",
         "noto-serif-armenian",
         "tiny5-duo"
-      ]
-    },
-    {
-      "id": "ethiopic",
-      "name": "Ethiopic",
-      "count": 7,
-      "families": [
-        "abyssinica-sil",
-        "agbalumo",
-        "google-sans",
-        "hibur-mono",
-        "menbere",
-        "noto-sans-ethiopic",
-        "noto-serif-ethiopic"
-      ]
-    },
-    {
-      "id": "lao",
-      "name": "Lao",
-      "count": 7,
-      "families": [
-        "dhyana",
-        "google-sans",
-        "noto-sans-lao",
-        "noto-sans-lao-looped",
-        "noto-sans-lao-ui",
-        "noto-serif-lao",
-        "phetsarath"
       ]
     },
     {

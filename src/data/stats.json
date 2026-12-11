@@ -1,21 +1,21 @@
 {
-  "fonts": 2043,
+  "fonts": 2047,
   "categories": 5,
   "subsets": 182,
   "designers": 610,
   "variable": {
-    "families": 594,
-    "percentage": 29.07
+    "families": 598,
+    "percentage": 29.21
   },
   "styles": {
-    "normal": 2041,
-    "italic": 367
+    "normal": 2045,
+    "italic": 371
   },
   "weights": {
     "100": 56,
     "200": 75,
     "300": 147,
-    "400": 2040,
+    "400": 2044,
     "500": 140,
     "600": 124,
     "700": 328,
@@ -24,16 +24,16 @@
   },
   "breakdown": {
     "categories": {
-      "sans-serif": 765,
+      "sans-serif": 769,
       "display": 508,
       "serif": 368,
       "handwriting": 356,
       "monospace": 46
     },
     "subsets": {
-      "menu": 2038,
-      "latin": 1896,
-      "latin-ext": 1569,
+      "menu": 2042,
+      "latin": 1900,
+      "latin-ext": 1573,
       "vietnamese": 545,
       "cyrillic": 310,
       "cyrillic-ext": 247,
@@ -46,8 +46,8 @@
       "hebrew": 63,
       "arabic": 61,
       "korean": 47,
-      "thai": 35,
-      "khmer": 29,
+      "thai": 36,
+      "khmer": 30,
       "telugu": 29,
       "symbols2": 19,
       "tamil": 19,
@@ -60,9 +60,9 @@
       "sinhala": 11,
       "chinese-simplified": 10,
       "emoji": 9,
+      "ethiopic": 8,
+      "lao": 8,
       "armenian": 7,
-      "ethiopic": 7,
-      "lao": 7,
       "oriya": 7,
       "syriac": 7,
       "braille": 6,
@@ -216,9 +216,9 @@
     }
   },
   "axes": {
-    "wght": 576,
+    "wght": 580,
     "wdth": 110,
-    "opsz": 29,
+    "opsz": 33,
     "slnt": 23,
     "ELSH": 16,
     "CRSV": 14,
