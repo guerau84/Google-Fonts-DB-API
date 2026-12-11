@@ -3,17 +3,17 @@
     {
       "id": "menu",
       "name": "Menu",
-      "count": 2038
+      "count": 2042
     },
     {
       "id": "latin",
       "name": "Latin",
-      "count": 1896
+      "count": 1900
     },
     {
       "id": "latin-ext",
       "name": "Latin Ext",
-      "count": 1569
+      "count": 1573
     },
     {
       "id": "vietnamese",
@@ -78,12 +78,12 @@
     {
       "id": "thai",
       "name": "Thai",
-      "count": 35
+      "count": 36
     },
     {
       "id": "khmer",
       "name": "Khmer",
-      "count": 29
+      "count": 30
     },
     {
       "id": "telugu",
@@ -146,18 +146,18 @@
       "count": 9
     },
     {
-      "id": "armenian",
-      "name": "Armenian",
-      "count": 7
-    },
-    {
       "id": "ethiopic",
       "name": "Ethiopic",
-      "count": 7
+      "count": 8
     },
     {
       "id": "lao",
       "name": "Lao",
+      "count": 8
+    },
+    {
+      "id": "armenian",
+      "name": "Armenian",
       "count": 7
     },
     {

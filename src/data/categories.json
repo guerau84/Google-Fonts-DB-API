@@ -3,7 +3,7 @@
     {
       "id": "sans-serif",
       "name": "Sans Serif",
-      "count": 765,
+      "count": 769,
       "families": [
         "42dot-sans",
         "abeezee",
@@ -206,6 +206,10 @@
         "golos-text",
         "google-sans",
         "google-sans-flex",
+        "google-sans-gurage",
+        "google-sans-khmer-loopless",
+        "google-sans-lao-loopless",
+        "google-sans-thai-loopless",
         "gothic-a1",
         "gotu",
         "gowun-dodum",

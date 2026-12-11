@@ -24728,6 +24728,198 @@
     }
   },
   {
+    "id": "google-sans-gurage",
+    "family": "Google Sans Gurage",
+    "category": "sans-serif",
+    "designer": {
+      "name": "Google"
+    },
+    "license": "OFL",
+    "dateAdded": "2026-12-04",
+    "subsets": [
+      "ethiopic",
+      "latin",
+      "latin-ext",
+      "menu"
+    ],
+    "styles": [
+      "normal",
+      "italic"
+    ],
+    "weights": [
+      400
+    ],
+    "variable": true,
+    "axes": [
+      {
+        "tag": "opsz",
+        "min": 17,
+        "max": 18
+      },
+      {
+        "tag": "wght",
+        "min": 400,
+        "max": 700
+      }
+    ],
+    "links": {
+      "googleFonts": "https://fonts.google.com/specimen/Google+Sans+Gurage",
+      "repository": ""
+    },
+    "css": {
+      "url": "https://fonts.googleapis.com/css2?family=Google+Sans+Gurage:opsz@17..18;wght@400..700&display=swap"
+    },
+    "previews": {
+      "svg": "fonts/google-sans-gurage/svg",
+      "png": "fonts/google-sans-gurage/png",
+      "webp": "fonts/google-sans-gurage/webp"
+    }
+  },
+  {
+    "id": "google-sans-khmer-loopless",
+    "family": "Google Sans Khmer Loopless",
+    "category": "sans-serif",
+    "designer": {
+      "name": "Google"
+    },
+    "license": "OFL",
+    "dateAdded": "2026-12-04",
+    "subsets": [
+      "khmer",
+      "latin",
+      "latin-ext",
+      "menu"
+    ],
+    "styles": [
+      "normal",
+      "italic"
+    ],
+    "weights": [
+      400
+    ],
+    "variable": true,
+    "axes": [
+      {
+        "tag": "opsz",
+        "min": 17,
+        "max": 18
+      },
+      {
+        "tag": "wght",
+        "min": 400,
+        "max": 700
+      }
+    ],
+    "links": {
+      "googleFonts": "https://fonts.google.com/specimen/Google+Sans+Khmer+Loopless",
+      "repository": ""
+    },
+    "css": {
+      "url": "https://fonts.googleapis.com/css2?family=Google+Sans+Khmer+Loopless:opsz@17..18;wght@400..700&display=swap"
+    },
+    "previews": {
+      "svg": "fonts/google-sans-khmer-loopless/svg",
+      "png": "fonts/google-sans-khmer-loopless/png",
+      "webp": "fonts/google-sans-khmer-loopless/webp"
+    }
+  },
+  {
+    "id": "google-sans-lao-loopless",
+    "family": "Google Sans Lao Loopless",
+    "category": "sans-serif",
+    "designer": {
+      "name": "Google"
+    },
+    "license": "OFL",
+    "dateAdded": "2026-12-04",
+    "subsets": [
+      "lao",
+      "latin",
+      "latin-ext",
+      "menu"
+    ],
+    "styles": [
+      "normal",
+      "italic"
+    ],
+    "weights": [
+      400
+    ],
+    "variable": true,
+    "axes": [
+      {
+        "tag": "opsz",
+        "min": 17,
+        "max": 18
+      },
+      {
+        "tag": "wght",
+        "min": 400,
+        "max": 700
+      }
+    ],
+    "links": {
+      "googleFonts": "https://fonts.google.com/specimen/Google+Sans+Lao+Loopless",
+      "repository": ""
+    },
+    "css": {
+      "url": "https://fonts.googleapis.com/css2?family=Google+Sans+Lao+Loopless:opsz@17..18;wght@400..700&display=swap"
+    },
+    "previews": {
+      "svg": "fonts/google-sans-lao-loopless/svg",
+      "png": "fonts/google-sans-lao-loopless/png",
+      "webp": "fonts/google-sans-lao-loopless/webp"
+    }
+  },
+  {
+    "id": "google-sans-thai-loopless",
+    "family": "Google Sans Thai Loopless",
+    "category": "sans-serif",
+    "designer": {
+      "name": "Google"
+    },
+    "license": "OFL",
+    "dateAdded": "2026-12-04",
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu",
+      "thai"
+    ],
+    "styles": [
+      "normal",
+      "italic"
+    ],
+    "weights": [
+      400
+    ],
+    "variable": true,
+    "axes": [
+      {
+        "tag": "opsz",
+        "min": 17,
+        "max": 18
+      },
+      {
+        "tag": "wght",
+        "min": 400,
+        "max": 700
+      }
+    ],
+    "links": {
+      "googleFonts": "https://fonts.google.com/specimen/Google+Sans+Thai+Loopless",
+      "repository": ""
+    },
+    "css": {
+      "url": "https://fonts.googleapis.com/css2?family=Google+Sans+Thai+Loopless:opsz@17..18;wght@400..700&display=swap"
+    },
+    "previews": {
+      "svg": "fonts/google-sans-thai-loopless/svg",
+      "png": "fonts/google-sans-thai-loopless/png",
+      "webp": "fonts/google-sans-thai-loopless/webp"
+    }
+  },
+  {
     "id": "gorditas",
     "family": "Gorditas",
     "category": "display",
