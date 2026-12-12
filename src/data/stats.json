@@ -1,39 +1,39 @@
 {
-  "fonts": 2047,
+  "fonts": 2049,
   "categories": 5,
   "subsets": 182,
-  "designers": 610,
+  "designers": 612,
   "variable": {
     "families": 598,
-    "percentage": 29.21
+    "percentage": 29.18
   },
   "styles": {
-    "normal": 2045,
-    "italic": 371
+    "normal": 2047,
+    "italic": 372
   },
   "weights": {
     "100": 56,
     "200": 75,
     "300": 147,
-    "400": 2044,
+    "400": 2046,
     "500": 140,
     "600": 124,
-    "700": 328,
+    "700": 329,
     "800": 78,
     "900": 69
   },
   "breakdown": {
     "categories": {
-      "sans-serif": 769,
+      "sans-serif": 771,
       "display": 508,
       "serif": 368,
       "handwriting": 356,
       "monospace": 46
     },
     "subsets": {
-      "menu": 2042,
-      "latin": 1900,
-      "latin-ext": 1573,
+      "menu": 2044,
+      "latin": 1902,
+      "latin-ext": 1575,
       "vietnamese": 545,
       "cyrillic": 310,
       "cyrillic-ext": 247,
