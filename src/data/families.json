@@ -21588,6 +21588,25 @@
       "axes": []
     },
     {
+      "id": "metropolitan-line",
+      "family": "Metropolitan Line",
+      "category": "sans-serif",
+      "designer": "Cyreal, Alexei Vanyashin, Michael Voronin",
+      "variable": false,
+      "styles": [
+        "normal"
+      ],
+      "weights": [
+        400
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": []
+    },
+    {
       "id": "miama",
       "family": "Miama",
       "category": "handwriting",
@@ -37659,6 +37678,27 @@
       "axes": []
     },
     {
+      "id": "sistype",
+      "family": "Sistype",
+      "category": "sans-serif",
+      "designer": "Florencia Sisti",
+      "variable": false,
+      "styles": [
+        "normal",
+        "italic"
+      ],
+      "weights": [
+        400,
+        700
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": []
+    },
+    {
       "id": "sitara",
       "family": "Sitara",
       "category": "serif",
@@ -43385,5 +43425,5 @@
       "axes": []
     }
   ],
-  "total": 2047
+  "total": 2049
 }

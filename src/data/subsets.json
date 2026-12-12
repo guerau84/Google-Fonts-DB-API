@@ -3,7 +3,7 @@
     {
       "id": "menu",
       "name": "Menu",
-      "count": 2042,
+      "count": 2044,
       "families": [
         "42dot-sans",
         "abeezee",
@@ -1011,6 +1011,7 @@
         "metal-mania",
         "metamorphous",
         "metrophobic",
+        "metropolitan-line",
         "miama",
         "michroma",
         "micro-5",
@@ -1780,6 +1781,7 @@
         "sintony",
         "sirin-stencil",
         "sirivennela",
+        "sistype",
         "sitara",
         "six-caps",
         "sixtyfour",
@@ -2052,7 +2054,7 @@
     {
       "id": "latin",
       "name": "Latin",
-      "count": 1900,
+      "count": 1902,
       "families": [
         "42dot-sans",
         "abeezee",
@@ -3052,6 +3054,7 @@
         "metal-mania",
         "metamorphous",
         "metrophobic",
+        "metropolitan-line",
         "miama",
         "michroma",
         "micro-5",
@@ -3692,6 +3695,7 @@
         "sintony",
         "sirin-stencil",
         "sirivennela",
+        "sistype",
         "sitara",
         "six-caps",
         "sixtyfour",
@@ -3959,7 +3963,7 @@
     {
       "id": "latin-ext",
       "name": "Latin Ext",
-      "count": 1573,
+      "count": 1575,
       "families": [
         "abeezee",
         "abhaya-libre",
@@ -4762,6 +4766,7 @@
         "metal-mania",
         "metamorphous",
         "metrophobic",
+        "metropolitan-line",
         "miama",
         "michroma",
         "micro-5",
@@ -5333,6 +5338,7 @@
         "silkscreen",
         "simonetta",
         "sintony",
+        "sistype",
         "sitara",
         "sixtyfour",
         "sixtyfour-convergence",

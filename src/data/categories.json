@@ -3,7 +3,7 @@
     {
       "id": "sans-serif",
       "name": "Sans Serif",
-      "count": 769,
+      "count": 771,
       "families": [
         "42dot-sans",
         "abeezee",
@@ -336,6 +336,7 @@
         "merge-one",
         "merriweather-sans",
         "metrophobic",
+        "metropolitan-line",
         "michroma",
         "mina",
         "mingzat",
@@ -672,6 +673,7 @@
         "signika-sc",
         "sintony",
         "sirivennela",
+        "sistype",
         "six-caps",
         "smooch-sans",
         "sn-pro",

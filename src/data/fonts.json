@@ -39463,6 +39463,41 @@
     }
   },
   {
+    "id": "metropolitan-line",
+    "family": "Metropolitan Line",
+    "category": "sans-serif",
+    "designer": {
+      "name": "Cyreal, Alexei Vanyashin, Michael Voronin"
+    },
+    "license": "OFL",
+    "dateAdded": "2026-11-18",
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "weights": [
+      400
+    ],
+    "variable": false,
+    "axes": [],
+    "links": {
+      "googleFonts": "https://fonts.google.com/specimen/Metropolitan+Line",
+      "repository": "https://github.com/googlefonts/metropolitan-line"
+    },
+    "css": {
+      "url": "https://fonts.googleapis.com/css2?family=Metropolitan+Line&display=swap"
+    },
+    "previews": {
+      "svg": "fonts/metropolitan-line/svg",
+      "png": "fonts/metropolitan-line/png",
+      "webp": "fonts/metropolitan-line/webp"
+    }
+  },
+  {
     "id": "miama",
     "family": "Miama",
     "category": "handwriting",
@@ -69243,6 +69278,43 @@
       "svg": "fonts/sirivennela/svg",
       "png": "fonts/sirivennela/png",
       "webp": "fonts/sirivennela/webp"
+    }
+  },
+  {
+    "id": "sistype",
+    "family": "Sistype",
+    "category": "sans-serif",
+    "designer": {
+      "name": "Florencia Sisti"
+    },
+    "license": "OFL",
+    "dateAdded": "2026-11-12",
+    "subsets": [
+      "latin",
+      "latin-ext",
+      "menu"
+    ],
+    "styles": [
+      "normal",
+      "italic"
+    ],
+    "weights": [
+      400,
+      700
+    ],
+    "variable": false,
+    "axes": [],
+    "links": {
+      "googleFonts": "https://fonts.google.com/specimen/Sistype",
+      "repository": "https://github.com/googlefonts/sistype"
+    },
+    "css": {
+      "url": "https://fonts.googleapis.com/css2?family=Sistype&display=swap"
+    },
+    "previews": {
+      "svg": "fonts/sistype/svg",
+      "png": "fonts/sistype/png",
+      "webp": "fonts/sistype/webp"
     }
   },
   {
